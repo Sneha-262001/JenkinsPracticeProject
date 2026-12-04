@@ -9,9 +9,9 @@ import org.testng.annotations.Test;
 
 import ReadData.FileUtility;
 
-public class LoginToApplication {
+public class LoginToApplication_Test {
 @Test
-public void login() throws IOException {
+public void login_test() throws IOException {
 //	FileUtility fuil=new FileUtility();
 //	String Browser = fuil.readDataFromPropertiesFile("browser");
 //	String url=fuil.readDataFromPropertiesFile("url");
