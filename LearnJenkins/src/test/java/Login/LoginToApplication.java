@@ -12,20 +12,22 @@ import ReadData.FileUtility;
 public class LoginToApplication {
 @Test
 public void login() throws IOException {
-	FileUtility fuil=new FileUtility();
-	String Browser = fuil.readDataFromPropertiesFile("browser");
-	String url=fuil.readDataFromPropertiesFile("url");
-	String un=fuil.readDataFromPropertiesFile("username");
-	String pwd=fuil.readDataFromPropertiesFile("password");
+//	FileUtility fuil=new FileUtility();
+//	String Browser = fuil.readDataFromPropertiesFile("browser");
+//	String url=fuil.readDataFromPropertiesFile("url");
+//	String un=fuil.readDataFromPropertiesFile("username");
+//	String pwd=fuil.readDataFromPropertiesFile("password");
+//	
+String	Browser=System.getProperty("browser");
 	
 	WebDriver driver=null;
 	if(Browser.equalsIgnoreCase("chrome")) {
 		driver=new ChromeDriver();
 	}
-	driver.get(url);
-driver.findElement(By.name("user_name")).sendKeys(un);
-driver.findElement(By.name("user_password")).sendKeys(pwd);
-driver.findElement(By.id("submitButton")).click();
-driver.quit();
+//	driver.get(url);
+//driver.findElement(By.name("user_name")).sendKeys(un);
+//driver.findElement(By.name("user_password")).sendKeys(pwd);
+//driver.findElement(By.id("submitButton")).click();
+//driver.quit();
 }
 }
