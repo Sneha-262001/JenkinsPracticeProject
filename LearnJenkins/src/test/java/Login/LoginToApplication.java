@@ -24,6 +24,7 @@ String	Browser=System.getProperty("browser");
 	if(Browser.equalsIgnoreCase("chrome")) {
 		driver=new ChromeDriver();
 	}
+	System.out.println(Browser);
 //	driver.get(url);
 //driver.findElement(By.name("user_name")).sendKeys(un);
 //driver.findElement(By.name("user_password")).sendKeys(pwd);
